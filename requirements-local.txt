@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional: embeddings on this computer when GEMINI_API_KEY is blank
+sentence-transformers>=4.1

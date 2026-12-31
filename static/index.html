@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahuja technical support</title>
+<link rel="stylesheet" href="/static/style.css">
+<body>
+<section id="login" hidden>
+  <form id="login-form" class="card">
+    <h1>Ahuja technical support</h1>
+    <label>Email<input id="email" type="email" autocomplete="username" required></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+    <p id="login-error" class="error" role="alert"></p>
+    <button class="primary">Sign in</button>
+  </form>
+</section>
+<div id="app" hidden>
+  <header>
+    <strong>Ahuja technical support</strong>
+    <nav id="tabs" aria-label="Sections"></nav>
+    <span id="who"></span>
+    <button id="logout">Sign out</button>
+  </header>
+  <main id="chat" class="view">
+    <aside><button id="new" class="primary">New question</button><div id="history"></div><button id="delete" hidden>Delete this conversation</button></aside>
+    <section>
+      <div id="log" aria-live="polite"></div>
+      <form id="ask"><textarea id="q" rows="1" maxlength="2000" aria-label="Question in English, Hindi or Hinglish" placeholder="Ask a question" required></textarea><button class="primary">Ask</button></form>
+    </section>
+  </main>
+  <main id="admin" class="view" hidden></main>
+</div>
+<dialog id="zoom"><button id="zoom-close">Close</button><img id="zoom-img" alt=""></dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
